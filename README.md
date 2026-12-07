@@ -88,8 +88,8 @@
 ## 环境与运行
 
 ```bash
-git clone https://github.com/Transformer-five/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/Transformer-five/hog-price-empirical-analysis.git
+cd hog-price-empirical-analysis
 pip install -r requirements.txt
 ```
 
@@ -146,6 +146,28 @@ python code/generate_charts.py          # 输出 figures/fig1—fig6（300 dpi�
 
 ---
 
+## 更新与同步
+
+本仓库目录即为日常工作的唯一规范副本，**代码改动请在 `code/` 中进行**：脚本使用相对路径，
+重新估计后图表会直接写入 `figures/`、清洗后数据写入 `data/`，无需手工搬运文件。
+
+更新完成后，任选一种方式同步到 GitHub：
+
+```bash
+# 方式一：命令行（可自定义提交信息）
+./sync.sh
+./sync.sh "补充 2026 年 1 月数据并重估 TVP-VAR"
+
+# 方式二：Windows 双击「同步上传.bat」
+```
+
+脚本会自动 `git add -A` → 提交 → 推送到 `main`。若工作区无改动则直接退出，不会产生空提交。
+
+> 原始工作目录中的第三方文献 PDF、项目申报书与中期检查表等行政材料未纳入本仓库（见 `.gitignore`），
+> 仅保留可公开的代码、数据、图表与研究报告。
+
+---
+
 ## 引用方式
 
 如本研究的方法或数据对您的工作有帮助，请引用：
@@ -156,7 +178,7 @@ python code/generate_charts.py          # 输出 figures/fig1—fig6（300 dpi�
   author = {Wu, Hao},
   year   = {2026},
   note   = {国家大学生创新创业训练计划项目 S202610487158},
-  url    = {https://github.com/Transformer-five/<repo-name>}
+  url    = {https://github.com/Transformer-five/hog-price-empirical-analysis}
 }
 ```
 
@@ -173,4 +195,4 @@ python code/generate_charts.py          # 输出 figures/fig1—fig6（300 dpi�
 
 - 项目名称：生猪价格形成机制研究（国家大学生创新创业训练计划，编号 S202610487158）
 - 项目负责人：吴昊　|　指导教师：邓世名 教授　|　单位：华中科技大学管理学院
-- 问题反馈：欢迎通过 [Issues](https://github.com/Transformer-five/<repo-name>/issues) 交流
+- 问题反馈：欢迎通过 [Issues](https://github.com/Transformer-five/hog-price-empirical-analysis/issues) 交流
