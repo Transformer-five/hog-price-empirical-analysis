@@ -163,6 +163,9 @@ python code/generate_charts.py          # 输出 figures/fig1—fig6（300 dpi�
 
 脚本会自动 `git add -A` → 提交 → 推送到 `main`。若工作区无改动则直接退出，不会产生空提交。
 
+> 提示：若推送时报 `CONNECT tunnel failed` 或认证失败，多为本地代理/VPN 未对 Git 生效。
+> 可先在 Git Bash 中执行一次 `git push` 确认凭据与代理，再回到双击方式。
+
 > 原始工作目录中的第三方文献 PDF、项目申报书与中期检查表等行政材料未纳入本仓库（见 `.gitignore`），
 > 仅保留可公开的代码、数据、图表与研究报告。
 
