@@ -62,7 +62,11 @@
 ├── figures/                        # fig1—fig6 实证图表输出目录
 ├── docs/
 │   ├── 生猪价格实证分析报告_OLS与VAR及TVP-VAR模型.pdf
-│   └── 生猪价格实证分析报告_OLS与VAR及TVP-VAR模型.docx
+│   ├── 生猪价格实证分析报告_OLS与VAR及TVP-VAR模型.docx
+│   └── ppt/
+│       ├── 生猪价格形成机制研究_大创中期汇报.pptx      # 22 页，中期检查答辩用
+│       ├── 生猪价格VAR模型研究进展汇报.pptx            # 24 页，阶段性研究汇报
+│       └── 生猪价格研究进度汇报_升级美化版.pptx        # 15 页，精简版进度汇报
 ├── requirements.txt
 └── sync.sh / 同步上传.bat            # 一键提交并推送到 GitHub
 ```
@@ -143,6 +147,10 @@ python code/generate_charts.py          # 输出 figures/fig1—fig6（300 dpi�
 
 - `docs/生猪价格实证分析报告_OLS与VAR及TVP-VAR模型.pdf` — 完整实证分析报告（含 5 张估计结果表、TVP-VAR 三阶段对比表与政策建议）
 - `figures/fig1—fig6` — 报告全部图表，300 dpi 可直接用于论文与答辩
+- `docs/ppt/` — 三份汇报演示文稿：中期检查答辩（22 页）、VAR 模型研究进展（24 页）、进度汇报精简版（15 页）
+
+> **隐私说明**：全部文档中的项目负责人、指导教师姓名已替换为 `×××`，文档属性中的作者信息亦已清空；
+> 项目编号 S202610487158 与单位信息作为项目标识保留。
 
 ---
 
@@ -178,7 +186,7 @@ python code/generate_charts.py          # 输出 figures/fig1—fig6（300 dpi�
 ```bibtex
 @misc{wu2026hogprice,
   title  = {生猪价格形成机制实证分析：基于 OLS、VAR/VECM 与 TVP-VAR 模型},
-  author = {Wu, Hao},
+  author = {{S202610487158 项目组}},
   year   = {2026},
   note   = {国家大学生创新创业训练计划项目 S202610487158},
   url    = {https://github.com/Transformer-five/hog-price-empirical-analysis}
@@ -197,5 +205,6 @@ python code/generate_charts.py          # 输出 figures/fig1—fig6（300 dpi�
 ## 项目信息
 
 - 项目名称：生猪价格形成机制研究（国家大学生创新创业训练计划，编号 S202610487158）
-- 项目负责人：吴昊　|　指导教师：邓世名 教授　|　单位：华中科技大学管理学院
+- 项目类型：国家大学生创新创业训练计划　|　单位：华中科技大学管理学院
+- 项目负责人与指导教师姓名已隐去，如需署名信息请通过 Issues 联系
 - 问题反馈：欢迎通过 [Issues](https://github.com/Transformer-five/hog-price-empirical-analysis/issues) 交流
