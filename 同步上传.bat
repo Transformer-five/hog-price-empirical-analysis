@@ -1,16 +1,15 @@
 @echo off
-chcp 65001 >nul
 setlocal
 cd /d "%~dp0"
 
+echo === 同步到 GitHub: hog-price-empirical-analysis ===
 git add -A
 git diff --cached --quiet
 if %errorlevel%==0 (
-    echo [!] 宸ヤ綔鍖烘病鏈夋柊鏀瑰姩锛屾棤闇�鍚屾
+    echo [!] 工作区没有新改动，无需同步
     goto :end
 )
 
-for /f "tokens=1-2 delims= " %%a in ("%date%") do set d=%%a %%b
 if "%~1"=="" (
     git commit -m "update: %date% %time%"
 ) else (
@@ -19,9 +18,10 @@ if "%~1"=="" (
 
 git push origin HEAD
 if %errorlevel%==0 (
-    echo [OK] 宸插悓姝ュ埌 GitHub
+    echo [OK] 已同步到 GitHub
+    git --no-pager log --oneline -1
 ) else (
-    echo [X] 鎺ㄩ�佸け璐ワ紝璇锋鏌ョ綉缁滄垨浠ｇ悊
+    echo [X] 推送失败，请检查网络或代理设置
 )
 
 :end
