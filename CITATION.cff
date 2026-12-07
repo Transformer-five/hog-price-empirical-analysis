@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "如果本研究对您的工作有帮助，请按以下格式引用。"
+title: "生猪价格形成机制实证分析：基于 OLS、VAR/VECM 与 TVP-VAR 模型"
+abstract: "基于 2019 年 7 月至 2025 年 11 月全国月度生猪全产业链监测数据，采用递进式 OLS、VAR/VECM 与 TVP-VAR 模型，识别生猪价格形成的三周期生物学时滞机制、短期惯性放大与长期成本均衡回归特征，并刻画 2024 年以来波动率收敛的结构性演进。"
+authors:
+  - family-names: "Wu"
+    given-names: "Hao"
+    affiliation: "华中科技大学管理学院"
+    alias: "吴昊"
+version: 1.0.0
+date-released: "2026-12-07"
+license: MIT
+keywords:
+  - 生猪价格
+  - 猪周期
+  - VAR
+  - VECM
+  - TVP-VAR
+  - 农产品价格
+  - 时变参数
